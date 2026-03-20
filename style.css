@@ -3,7 +3,8 @@ body {
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  
+  height: 100vh;
+  min-width: fit-content;
 }
 #card {
   place-self: center;
@@ -12,18 +13,21 @@ body {
   border-radius: 20px;
   background-color: rgba(236, 5, 244, 0.867);
   border-style: hidden;
-  box-shadow: 5px 5px 10px rgba(2, 3, 6, 7);
+
   align-items: center;
   flex-direction: column;
   display: inline-flex;
   margin-top: 100px;
   margin-left: 450px;
-  background-image: url("nature4.jpg");
+  background-image:  url("nature4.jpg");
+}
+#card p{
+  color: aliceblue;
 }
 #weather {
   background-color: rgb(12, 10, 21);
   width: 300px;
-  height: 50px;
+  height: 40px;
   margin-top: 10px;
   justify-content: center;
   display: flex;
@@ -53,20 +57,19 @@ body {
   height: 60px;
   box-shadow: 5px 5px 4px rgba(2, 7, 6, 7);
   justify-content: space-between;
-  margin-top: 20px;
+  margin-top: 10px;
 }
 
 #input {
-  width: 550px;
+  width: 650px;
   height: 40px;
   margin-left: 20px;
-
-  border-radius: 20px;
   text-align: center;
-  background-color: rgba(8, 27, 244, 0.73);
-  border: none;
+  background-color: rgb(7, 7, 249);
+  border-radius: 10px;
+  border: hidden;
   color: aliceblue;
-  font-size: large;
+  font-size: 20px;
   font-weight: bold;
   font-family:
     system-ui,
@@ -85,10 +88,11 @@ body {
   width: 100px;
   height: 40px;
   border-radius: 20px;
-  background-color: rgba(8, 27, 244, 0.73);
+  background-color: rgb(38, 0, 255);
   margin-right: 20px;
   color: aliceblue;
   border: none;
+  font-size: 20px;
 }
 #btn:hover {
   background-color: rgb(238, 5, 5);
@@ -167,3 +171,4 @@ h2 {
   font-size: 30px;
   color: white;
 }
+
